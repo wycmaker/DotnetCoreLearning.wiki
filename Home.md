@@ -16,10 +16,10 @@
 
 ### 專案建立
 
-[Visual Studio 建立專案](https://github.com/wycmaker/DotnetCoreLearning/wiki/A_1.-%E4%BD%BF%E7%94%A8Visual-Studio%E9%96%8B%E7%99%BC.Net-Core-Web%E5%B0%88%E6%A1%88)
+[1. Visual Studio 建立專案](https://github.com/wycmaker/DotnetCoreLearning/wiki/A_1.-%E4%BD%BF%E7%94%A8Visual-Studio%E9%96%8B%E7%99%BC.Net-Core-Web%E5%B0%88%E6%A1%88)
 
-[.Net CLI建立專案](https://github.com/wycmaker/DotnetCoreLearning/wiki/B_1.-%E5%BB%BA%E7%AB%8B.Net-Core-%E5%B0%88%E6%A1%88)
+[2. .Net CLI建立專案](https://github.com/wycmaker/DotnetCoreLearning/wiki/B_1.-%E5%BB%BA%E7%AB%8B.Net-Core-%E5%B0%88%E6%A1%88)
 
 ### 發佈教學
 
-[發佈至IIS](https://github.com/wycmaker/DotnetCoreLearning/wiki/6.-%E7%99%BC%E4%BD%88%E8%87%B3IIS)
+[1. 發佈至IIS](https://github.com/wycmaker/DotnetCoreLearning/wiki/6.-%E7%99%BC%E4%BD%88%E8%87%B3IIS)
